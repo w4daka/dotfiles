@@ -1,4 +1,3 @@
-
 [Default Applications]
 text/html=vivaldi-stable.desktop
 x-scheme-handler/http=vivaldi-stable.desktop
@@ -7,3 +6,8 @@ x-scheme-handler/about=vivaldi-stable.desktop
 x-scheme-handler/unknown=vivaldi-stable.desktop
 x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 x-scheme-handler/codex=chatgpt.desktop
+x-scheme-handler/t3code=com.t3tools.T3Code.desktop
+x-scheme-handler/antigravity=antigravity.desktop
+
+[Added Associations]
+x-scheme-handler/antigravity=antigravity.desktop;

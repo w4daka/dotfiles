@@ -50,6 +50,8 @@ return {
 
       -- javascriptはprettierdかprettier。実行可能なほうだけ実行する
       javascript = {
+        'oxfmt',
+        'biome',
         'prettierd',
         'prettier',
         -- 実行可能なほうだけ実行するようにするオプション
@@ -57,29 +59,44 @@ return {
       },
       -- javascriptと同
       javascriptreact = {
+        'oxfmt',
+        'biome',
         'prettierd',
         'prettier',
         stop_after_first = true,
       },
       -- javascriptと同
       typescript = {
+        'oxfmt',
+        'biome',
         'prettierd',
         'prettier',
         stop_after_first = true,
       },
       -- javascriptと同
       typescriptreact = {
+        'oxfmt',
+        'biome',
         'prettierd',
         'prettier',
         stop_after_first = true,
       },
       -- jsonはprittier、prettierdに変えられないか？=>変えた
       json = {
+        'oxfmt',
+        'biome',
         'prettierd',
         'prettier',
         stop_after_first = true,
       },
-      yaml = { 'prettierd', 'prettier', stop_after_first = true },
+      jsonc = {
+        'biome',
+        'oxfmt',
+        'prettierd',
+        'prettier',
+        stop_after_first = true,
+      },
+      yaml = { 'oxfmt', 'prettierd', 'prettier', stop_after_first = true },
     },
 
     --保存時にConformがformatを実行するための設定

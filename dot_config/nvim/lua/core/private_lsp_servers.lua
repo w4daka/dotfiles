@@ -120,4 +120,6 @@ vim.lsp.enable({
   'clangd',
   'gopls',
   'ruff',
+  'jsonls',
+  'yamlls',
 })

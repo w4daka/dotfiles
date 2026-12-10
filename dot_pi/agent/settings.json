@@ -1,8 +1,8 @@
 {
-  "lastChangelogVersion": "1.3.0",
+  "lastChangelogVersion": "1.9.1",
   "theme": "dark",
   "defaultProvider": "opencode-go",
-  "defaultModel": "muse-spark-1.3-contributor",
+  "defaultModel": "deepseek-v4.1-flash",
   "defaultThinkingLevel": "medium",
   "packages": [
     "npm:@gotgenes/pi-permission-system",
@@ -22,15 +22,30 @@
     },
     "npm:pi-ask-user",
     "npm:@dietrichgebert/ponytail",
-    "npm:@ff-labs/pi-fff",
+    {
+      "source": "npm:@ff-labs/pi-fff",
+      "extensions": [
+        "-src/index.ts"
+      ]
+    },
     "npm:pi-context-view",
     "npm:@narumitw/pi-btw",
     "npm:pi-subagents",
-    "npm:pi-cc-extensions"
+    "npm:pi-cc-extensions",
+    "git:github.com/nicobailon/visual-explainer"
   ],
   "tuiMode": "regular",
   "quietStartup": false,
   "extensions": [
     "-extensions/gondolin/index.ts"
-  ]
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "49.0.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.0",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
+    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.67.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.26",
+    "{\"source\":\"git:github.com/nicobailon/visual-explainer\",\"scope\":\"user\"}": "0.16.0"
+  }
 }

@@ -277,31 +277,31 @@ return { -- Collection of various small independent plugins/modules
         base0E = '#ffb9ff',
         base0F = '#0099c6',
       }
-      require('mini.base16').setup({
-        palette = base16_kawarimidoll,
-        use_cterm = true,
-      })
-
-      -- 背景を透過させる（既存の色を保ったまま bg だけ消す）
-      for _, group in ipairs({
-        'Normal',
-        'NormalNC',
-        'NormalFloat',
-        'FloatBorder',
-        'SignColumn',
-        'EndOfBuffer',
-      }) do
-        local hl = vim.api.nvim_get_hl(0, { name = group })
-        hl.bg = nil
-        hl.ctermbg = nil
-        vim.api.nvim_set_hl(0, group, hl)
-      end
-      -- 例: コメントをイタリックに、カーソル行を少し明るく
-      local comment = vim.api.nvim_get_hl(0, { name = 'Comment' })
-      comment.italic = true
-      vim.api.nvim_set_hl(0, 'Comment', comment)
-      vim.api.nvim_set_hl(0, 'CursorLine', { bg = '#2a2733' })
-      vim.api.nvim_set_hl(0, 'Visual', { fg = '#1f1d24', bg = '#8fecd9' })
+      --   require('mini.base16').setup({
+      --     palette = base16_kawarimidoll,
+      --     use_cterm = true,
+      --   })
+      --
+      --   -- 背景を透過させる（既存の色を保ったまま bg だけ消す）
+      --   for _, group in ipairs({
+      --     'Normal',
+      --     'NormalNC',
+      --     'NormalFloat',
+      --     'FloatBorder',
+      --     'SignColumn',
+      --     'EndOfBuffer',
+      --   }) do
+      --     local hl = vim.api.nvim_get_hl(0, { name = group })
+      --     hl.bg = nil
+      --     hl.ctermbg = nil
+      --     vim.api.nvim_set_hl(0, group, hl)
+      --   end
+      --   -- 例: コメントをイタリックに、カーソル行を少し明るく
+      --   local comment = vim.api.nvim_get_hl(0, { name = 'Comment' })
+      --   comment.italic = true
+      --   vim.api.nvim_set_hl(0, 'Comment', comment)
+      --   vim.api.nvim_set_hl(0, 'CursorLine', { bg = '#2a2733' })
+      --   vim.api.nvim_set_hl(0, 'Visual', { fg = '#1f1d24', bg = '#8fecd9' })
     end,
   },
   { -- Icon provider

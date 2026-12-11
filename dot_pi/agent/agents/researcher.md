@@ -3,7 +3,7 @@ name: researcher
 description: Investigates a question against primary sources and saves findings as a single Markdown note in the repo
 tools: read, bash, write, edit
 deny-tools: claude
-model: opencode-go/muse-spark-1.3-contributor
+model: opencode-go/deepseek-v4.1-flash
 thinking: minimal
 spawning: false
 auto-exit: true

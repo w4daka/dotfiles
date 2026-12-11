@@ -31,7 +31,18 @@
     "npm:pi-context-view",
     "npm:@narumitw/pi-btw",
     "npm:pi-subagents",
-    "npm:pi-cc-extensions",
+    {
+      "source": "npm:pi-cc-extensions",
+      "extensions": [
+        "-extensions/index.ts"
+      ],
+      "themes": [
+        "-themes/cc-dark-hc.json",
+        "-themes/cc-dark.json",
+        "-themes/cc-light-hc.json",
+        "-themes/cc-light.json"
+      ]
+    },
     "git:github.com/nicobailon/visual-explainer"
   ],
   "tuiMode": "regular",

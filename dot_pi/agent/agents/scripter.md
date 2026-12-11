@@ -3,7 +3,7 @@ name: scripter
 description: Builds a small generic shell script from a proven one-liner and verifies it against real data
 tools: read, bash, write, edit
 deny-tools: claude
-model: opencode-go/muse-spark-1.3-contributor
+model: opencode-go/deepseek-v4.1-flash
 thinking: minimal
 spawning: false
 auto-exit: true

@@ -63,3 +63,19 @@ vim.api.nvim_create_autocmd('FileType', {
     end
   end,
 })
+
+vim.api.nvim_create_autocmd('ColorScheme', {
+  callback = function()
+    require('mini.colors')
+      .get_colorscheme()
+      :resolve_links()
+      :add_transparency({
+        general = true,
+        float = true,
+        statuscolumn = true,
+        statusline = true,
+        tabline = true,
+      })
+      :apply()
+  end,
+})

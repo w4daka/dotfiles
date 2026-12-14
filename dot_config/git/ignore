@@ -1,0 +1,37 @@
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+Session.vim
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# OS / Linux
+.DS_Store
+.directory
+.Trash-*
+
+# Build / dependencies
+node_modules/
+dist/
+target/
+__pycache__/
+.venv/
+
+# Logs / temp
+*.log
+*.tmp
+.cache/
+tmp/

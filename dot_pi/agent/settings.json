@@ -1,58 +1,18 @@
 {
-  "lastChangelogVersion": "1.9.1",
+  "lastChangelogVersion": "1.10.0",
   "theme": "dark",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",
   "defaultThinkingLevel": "medium",
-  "packages": [
-    "npm:@gotgenes/pi-permission-system",
-    {
-      "source": "npm:@demigodmode/pi-web-agent",
-      "extensions": [
-        "-dist/extension.js"
-      ]
-    },
-    "npm:pi-lens",
-    "npm:donsetch",
-    {
-      "source": "git:github.com/HazAT/pi-interactive-subagents",
-      "extensions": [
-        "-pi-extension/subagents/index.ts"
-      ]
-    },
-    "npm:pi-ask-user",
-    "npm:@dietrichgebert/ponytail",
-    {
-      "source": "npm:@ff-labs/pi-fff",
-      "extensions": [
-        "-src/index.ts"
-      ]
-    },
-    "npm:pi-context-view",
-    "npm:@narumitw/pi-btw",
-    "npm:pi-subagents",
-    {
-      "source": "npm:pi-cc-extensions",
-      "extensions": [
-        "-extensions/index.ts"
-      ],
-      "themes": [
-        "-themes/cc-dark-hc.json",
-        "-themes/cc-dark.json",
-        "-themes/cc-light-hc.json",
-        "-themes/cc-light.json"
-      ]
-    },
-    "git:github.com/nicobailon/visual-explainer"
-  ],
+  "packages": [],
   "tuiMode": "regular",
   "quietStartup": false,
   "extensions": [
     "-extensions/gondolin/index.ts"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "49.0.0",
-    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.0",
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "51.0.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.1",
     "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
     "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.67.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",

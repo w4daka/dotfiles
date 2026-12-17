@@ -1,0 +1,5 @@
+interface:
+  display_name: "Teach MD"
+  short_description: "Learn through Markdown lessons and evaluated activities"
+policy:
+  allow_implicit_invocation: false

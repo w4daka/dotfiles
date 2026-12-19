@@ -33,7 +33,7 @@ local fileManager = "thunar"
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd("hypridle")
-	hl.exec_cmd("dms run")
+	hl.exec_cmd("copyq & hyprpaper & hypridle &waybar & mako")
 	hl.exec_cmd("systemctl --user start hyprpolkitagent")
 	-- hl.exec_cmd("nwg-dock-hyprland -p bottom -i 44 -lp start -c 'rofi -show drun'")
 end)

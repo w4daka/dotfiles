@@ -56,8 +56,6 @@ vim.keymap.set('c', '<c-b>', '<left>', { desc = 'Emacs like left' })
 vim.keymap.set('c', '<c-f>', '<right>', { desc = 'Emacs like right' })
 vim.keymap.set('c', '<c-a>', '<home>', { desc = 'Emacs like home' })
 vim.keymap.set('c', '<c-e>', '<end>', { desc = 'Emacs like end' })
-vim.keymap.set('c', '<c-h>', '<bs>', { desc = 'Emacs like bs' })
-vim.keymap.set('c', '<c-d>', '<del>', { desc = 'Emacs like del' })
 
 vim.keymap.set('n', '<space>;', '@:', { desc = 'Re-run the last command' })
 vim.keymap.set('n', '<space>w', '<cmd>write<cr>', { desc = 'Write' })

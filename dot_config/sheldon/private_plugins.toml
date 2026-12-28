@@ -20,9 +20,7 @@ github = "zsh-users/zsh-autosuggestions"
 github = "babarot/enhancd"
 [plugins.zsh-you-should-use]
 github = "MichaelAquilina/zsh-you-should-use"
-[plugins.ls]
-github = "zpm-zsh/ls"
- [plugins.zoxide]
+[plugins.zoxide]
 inline = 'eval "$(zoxide init zsh)"'
 # [plugins.powerlevel10k] # starship使用中は無効 (二重プロンプト防止)
 # github = "romkatv/powerlevel10k"

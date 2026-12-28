@@ -97,6 +97,8 @@ return {
         stop_after_first = true,
       },
       yaml = { 'oxfmt', 'prettierd', 'prettier', stop_after_first = true },
+
+      Dockerfile = { 'dockerfmt' },
     },
 
     --保存時にConformがformatを実行するための設定

@@ -99,6 +99,7 @@ return {
       yaml = { 'oxfmt', 'prettierd', 'prettier', stop_after_first = true },
 
       Dockerfile = { 'dockerfmt' },
+      bash = { 'shfmt' },
     },
 
     --保存時にConformがformatを実行するための設定

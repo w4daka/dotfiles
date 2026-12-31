@@ -124,4 +124,5 @@ vim.lsp.enable({
   'yamlls',
   'docker_compose_language_service',
   'dockerls',
+  'bashls',
 })

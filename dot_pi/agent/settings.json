@@ -1,22 +1,24 @@
 {
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.12.0",
   "theme": "dark",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",
-  "defaultThinkingLevel": "medium",
+  "defaultThinkingLevel": "low",
+  "defaultTools": [
+    "+codemode",
+    "+grep"
+  ],
   "packages": [],
   "tuiMode": "regular",
   "quietStartup": false,
-  "extensions": [
-    "-extensions/gondolin/index.ts"
-  ],
-  "extensionChangelogVersions": {
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "51.0.0",
-    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.1",
-    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
-    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.67.0",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
-    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.26",
-    "{\"source\":\"git:github.com/nicobailon/visual-explainer\",\"scope\":\"user\"}": "0.16.0"
-  }
+  "extensions": [],
+  "extensionChangelogVersions": {},
+  "images": {
+    "blockImages": true
+  },
+  "markdown": {
+    "mermaid": "streaming",
+    "showLinkUrls": true
+  },
+  "defaultProjectTrust": "ask"
 }
